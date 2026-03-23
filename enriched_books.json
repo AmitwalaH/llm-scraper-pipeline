@@ -1,0 +1,102 @@
+[
+  {
+    "title": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+    "price": 22.6,
+    "rating": 4,
+    "availability": "in stock",
+    "genre": "Non-Fiction",
+    "audience": "Adults",
+    "recommendation": "This book offers an inspiring true story of perseverance and teamwork during the 1936 Berlin Olympics.",
+    "value_score": 1.77
+  },
+  {
+    "title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+    "price": 17.93,
+    "rating": 3,
+    "availability": "in stock",
+    "genre": "Fiction",
+    "audience": "Adults",
+    "recommendation": "This historical novel offers a compelling look into the life of a pioneering feminist and her controversial journey.",
+    "value_score": 1.67
+  },
+  {
+    "title": "The Dirty Little Secrets of Getting Your Dream Job",
+    "price": 33.34,
+    "rating": 4,
+    "availability": "in stock",
+    "genre": "Self-Help",
+    "audience": "Adults",
+    "recommendation": "This book offers practical advice and insights to help you navigate the job market and achieve your career aspirations.",
+    "value_score": 1.2
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind",
+    "price": 54.23,
+    "rating": 5,
+    "availability": "in stock",
+    "genre": "History",
+    "audience": "Adults",
+    "recommendation": "A thought-provoking exploration of the history of humankind, perfect for anyone interested in understanding our species' journey.",
+    "value_score": 0.92
+  },
+  {
+    "title": "A Light in the Attic",
+    "price": 51.77,
+    "rating": 3,
+    "availability": "in stock",
+    "genre": "Children",
+    "audience": "All Ages",
+    "recommendation": "A Light in the Attic is a collection of whimsical poems that will delight children and adults alike with its playful language and imaginative scenarios.",
+    "value_score": 0.58
+  },
+  {
+    "title": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+    "price": 57.25,
+    "rating": 3,
+    "availability": "in stock",
+    "genre": "Biography",
+    "audience": "Adults",
+    "recommendation": "A fascinating look into the rise of the American indie music scene, offering a glimpse into the culture and stories behind iconic bands.",
+    "value_score": 0.52
+  },
+  {
+    "title": "Olio",
+    "price": 23.88,
+    "rating": 1,
+    "availability": "in stock",
+    "genre": "Fiction",
+    "audience": "Adults",
+    "recommendation": "This book currently has a very low rating, so it might not be a good choice, but it's listed as fiction.",
+    "value_score": 0.42
+  },
+  {
+    "title": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+    "price": 37.59,
+    "rating": 1,
+    "availability": "in stock",
+    "genre": "Science",
+    "audience": "Adults",
+    "recommendation": "This book offers a fascinating look at early science fiction, perfect for enthusiasts of speculative storytelling.",
+    "value_score": 0.27
+  },
+  {
+    "title": "Soumission",
+    "price": 50.1,
+    "rating": 1,
+    "availability": "in stock",
+    "genre": "Fiction",
+    "audience": "All Ages",
+    "recommendation": "This book offers a unique narrative that can engage readers of all ages.",
+    "value_score": 0.2
+  },
+  {
+    "title": "The Black Maria",
+    "price": 52.15,
+    "rating": 1,
+    "availability": "in stock",
+    "genre": "Mystery",
+    "audience": "Adults",
+    "recommendation": "While this book received a low rating, it might appeal to mystery enthusiasts seeking a challenging read.",
+    "value_score": 0.19
+  }
+]
